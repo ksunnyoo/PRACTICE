@@ -1,0 +1,6 @@
+{
+  "name": "AI STUDIO",
+  "description": "AI 기반 디젤엔진 시운전 데이터 분석 및 이상 탐지 플랫폼 (AI-powered Diesel Engine Commissioning Anomaly Detection Platform)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
